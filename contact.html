@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bravos Media — Bold Ideas. Brave Execution.</title>
+  <meta name="description" content="Bravos Media — strategic marketing and disruptive advertising agency. We build brands that demand attention." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="glass-nav fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-display text-3xl leading-none">
+        <span class="text-gold">BRAVOS</span><span class="text-white"> MEDIA</span>
+      </a>
+      <div class="hidden md:flex items-center gap-9 text-sm font-semibold uppercase tracking-wide">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <a href="contact.html" class="btn-gold hidden md:inline-flex px-6 py-3 text-sm">Start a Project</a>
+      <button id="mobile-menu-btn" class="md:hidden text-gold" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="mobile-drawer md:hidden glass-nav px-5">
+      <div class="flex flex-col py-4 gap-1 text-sm font-semibold uppercase tracking-wide">
+        <a href="index.html" class="mobile-nav-link nav-link py-3">Home</a>
+        <a href="about.html" class="mobile-nav-link nav-link py-3">About</a>
+        <a href="services.html" class="mobile-nav-link nav-link py-3">Services</a>
+        <a href="work.html" class="mobile-nav-link nav-link py-3">Work</a>
+        <a href="contact.html" class="mobile-nav-link nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-gold mt-3 px-6 py-3 text-sm">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+        <span class="badge reveal">Get In Touch</span>
+        <h1 class="reveal font-display text-6xl sm:text-7xl lg:text-8xl mt-6 leading-[0.92]">
+          Let's Go Brave <span class="text-gold">Together</span>
+        </h1>
+        <p class="reveal text-lg lg:text-xl text-white/65 max-w-2xl mx-auto mt-7">
+          Big idea? Bold goal? Tell us about your brand. We'll bring the strategy, the creative, and the relentless execution to make it impossible to ignore.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT GRID -->
+    <section class="section-padding">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-5 gap-10">
+
+        <!-- LEFT: FORM -->
+        <div class="lg:col-span-3 reveal">
+          <div class="card-dark rounded-3xl p-7 sm:p-10">
+            <h2 class="font-display text-4xl lg:text-5xl">Send Us Your Brief</h2>
+            <p class="text-white/60 mt-3">Fields marked with <span class="text-gold">*</span> are required. The more detail, the sharper our first response.</p>
+
+            <form id="contact-form" class="mt-8 grid sm:grid-cols-2 gap-5" novalidate>
+              <div class="field-wrap">
+                <label class="block text-sm font-semibold uppercase tracking-wide text-white/70 mb-2">Full Name <span class="text-gold">*</span></label>
+                <input type="text" name="name" data-required class="form-input" placeholder="Jane Brave" />
+                <p class="error-text"></p>
+              </div>
+              <div class="field-wrap">
+                <label class="block text-sm font-semibold uppercase tracking-wide text-white/70 mb-2">Email <span class="text-gold">*</span></label>
+                <input type="email" name="email" data-required class="form-input" placeholder="jane@brand.com" />
+                <p class="error-text"></p>
+              </div>
+              <div class="field-wrap">
+                <label class="block text-sm font-semibold uppercase tracking-wide text-white/70 mb-2">Phone</label>
+                <input type="tel" name="phone" class="form-input" placeholder="+1 555 000 0000" />
+                <p class="error-text"></p>
+              </div>
+              <div class="field-wrap">
+                <label class="block text-sm font-semibold uppercase tracking-wide text-white/70 mb-2">Company</label>
+                <input type="text" name="company" class="form-input" placeholder="Brand Co." />
+                <p class="error-text"></p>
+              </div>
+              <div class="field-wrap">
+                <label class="block text-sm font-semibold uppercase tracking-wide text-white/70 mb-2">Service Interested In <span class="text-gold">*</span></label>
+                <select name="service" data-required class="form-input">
+                  <option value="">Select a service…</option>
+                  <option value="brand-strategy">Brand Strategy</option>
+                  <option value="performance-ads">Performance Advertising</option>
+                  <option value="creative-production">Creative Production</option>
+                  <option value="social-media">Social Media</option>
+                  <option value="seo-content">SEO &amp; Content</option>
+                  <option value="full-service">Full-Service Partnership</option>
+                </select>
+                <p class="error-text"></p>
+              </div>
+              <div class="field-wrap">
+                <label class="block text-sm font-semibold uppercase tracking-wide text-white/70 mb-2">Project Budget <span class="text-gold">*</span></label>
+                <select name="budget" data-required class="form-input">
+                  <option value="">Select a range…</option>
+                  <option value="under-5k">Under $5K</option>
+                  <option value="5k-15k">$5K – $15K</option>
+                  <option value="15k-50k">$15K – $50K</option>
+                  <option value="50k-100k">$50K – $100K</option>
+                  <option value="100k-plus">$100K+</option>
+                </select>
+                <p class="error-text"></p>
+              </div>
+              <div class="field-wrap sm:col-span-2">
+                <label class="block text-sm font-semibold uppercase tracking-wide text-white/70 mb-2">Project Brief <span class="text-gold">*</span></label>
+                <textarea name="brief" data-required rows="5" class="form-input" placeholder="Tell us about your brand, your goals, and what brave looks like to you…"></textarea>
+                <p class="error-text"></p>
+              </div>
+              <div class="sm:col-span-2">
+                <button type="submit" class="btn-gold w-full sm:w-auto px-9 py-4">Send My Brief</button>
+              </div>
+            </form>
+
+            <div id="form-success" class="hidden">
+              <div class="card-dark rounded-3xl p-10 text-center border-gold reveal">
+                <div class="text-gold mb-4 flex justify-center"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+                <h3 class="font-display text-4xl">Brief Received</h3>
+                <p class="text-white/70 mt-3 text-lg">We'll be in touch within 24 hours. 🚀</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: CONTACT INFO -->
+        <div class="lg:col-span-2 reveal">
+          <div class="card-dark rounded-3xl p-7 sm:p-10 h-full flex flex-col">
+            <h2 class="font-display text-4xl lg:text-5xl">Reach Us Direct</h2>
+            <p class="text-white/60 mt-3">Prefer to skip the form? Connect with us however you like.</p>
+
+            <div class="mt-8 space-y-6">
+              <div class="flex items-start gap-4">
+                <div class="text-gold mt-1"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></svg></div>
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-white/50">Email</p>
+                  <a href="mailto:hello@bravosmedia.com" class="footer-link text-lg font-semibold">hello@bravosmedia.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="text-gold mt-1"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-white/50">Phone</p>
+                  <a href="tel:+15550123489" class="footer-link text-lg font-semibold">+1 555 012 3489</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="text-gold mt-1"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-white/50">Studio</p>
+                  <p class="text-lg font-semibold">240 Vanguard Ave, Suite 1200<br>Los Angeles, CA 90015</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="text-gold mt-1"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg></div>
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-white/50">Office Hours</p>
+                  <p class="text-lg font-semibold">Mon – Fri · 9:00 AM – 6:00 PM PST</p>
+                  <p class="text-white/50 text-sm">Weekend launches? We're on call.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-auto pt-8">
+              <p class="text-xs uppercase tracking-widest text-white/50 mb-4">Follow The Brave</p>
+              <div class="flex gap-3">
+                <a href="#" class="social-icon" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+                <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8h5v16H0V8zm7.5 0H12v2.2h.07c.63-1.2 2.17-2.46 4.46-2.46C21.4 7.74 24 10 24 14.6V24h-5v-8.2c0-1.96-.04-4.48-2.73-4.48-2.73 0-3.15 2.13-3.15 4.34V24h-5V8z"/></svg></a>
+                <a href="#" class="social-icon" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.5h3.7l-8 9.1L24 22.5h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.5h7.6l5.2 6.9 6.1-6.9zm-1.3 18.8h2L6.5 3.6H4.4l13.2 16.7z"/></svg></a>
+                <a href="#" class="social-icon" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP PLACEHOLDER -->
+    <section class="pb-4">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="reveal card-dark rounded-3xl overflow-hidden relative h-80 sm:h-96"
+             style="background-image:
+               linear-gradient(rgba(13,13,13,.78), rgba(13,13,13,.78)),
+               url('https://picsum.photos/seed/bravosmap/1600/600');
+               background-size:cover; background-position:center;">
+          <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+            <div class="text-gold mb-4"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <p class="font-display text-4xl sm:text-5xl">Map</p>
+            <p class="text-white/60 mt-2">240 Vanguard Ave, Suite 1200 · Los Angeles, CA</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="section-padding" style="background:#111111">
+      <div class="max-w-3xl mx-auto px-5 lg:px-8">
+        <div class="text-center mb-14 reveal">
+          <span class="badge">FAQ</span>
+          <h2 class="font-display text-5xl lg:text-6xl mt-5">Questions, Answered</h2>
+        </div>
+
+        <div class="space-y-4">
+          <div class="accordion-item card-dark rounded-2xl px-6 reveal">
+            <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-6 text-left font-display text-2xl">
+              <span>How long does a campaign take?</span>
+              <span class="plus text-gold text-3xl leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="text-white/65 pb-6">Timelines depend on scope. A focused paid-media sprint can launch in 1–2 weeks, while a full brand strategy and creative build typically runs 6–10 weeks from kickoff. We map out clear milestones before we start so you always know what's next.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item card-dark rounded-2xl px-6 reveal">
+            <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-6 text-left font-display text-2xl">
+              <span>What's your minimum budget?</span>
+              <span class="plus text-gold text-3xl leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="text-white/65 pb-6">Most retainer partnerships start at $5K per month, with project-based work scoped to your goals. We'll always recommend the right level of investment for the impact you're after — and never sell you more than you need.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item card-dark rounded-2xl px-6 reveal">
+            <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-6 text-left font-display text-2xl">
+              <span>Do you work with brands in any industry?</span>
+              <span class="plus text-gold text-3xl leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="text-white/65 pb-6">We've driven growth across DTC, SaaS, hospitality, fitness, and beauty. What matters most isn't your category — it's your ambition. If you're ready to be bold, we're ready to build.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item card-dark rounded-2xl px-6 reveal">
+            <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-6 text-left font-display text-2xl">
+              <span>How do you measure success?</span>
+              <span class="plus text-gold text-3xl leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="text-white/65 pb-6">Every engagement is anchored to KPIs we set together — ROAS, CAC, conversion rate, pipeline, or brand lift. You'll get transparent dashboards and regular reporting, so the results speak louder than the pitch.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item card-dark rounded-2xl px-6 reveal">
+            <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-6 text-left font-display text-2xl">
+              <span>What happens after I send my brief?</span>
+              <span class="plus text-gold text-3xl leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <p class="text-white/65 pb-6">Within 24 hours, a strategist will reach out to schedule a discovery call. We'll dig into your goals, share initial thinking, and follow up with a tailored proposal and roadmap. No pressure, no fluff.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="background:#0a0a0a; border-top:2px solid var(--gold)">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-16 grid md:grid-cols-2 lg:grid-cols-5 gap-10">
+      <div class="lg:col-span-2">
+        <a href="index.html" class="font-display text-3xl"><span class="text-gold">BRAVOS</span><span class="text-white"> MEDIA</span></a>
+        <p class="text-white/55 mt-4 max-w-xs">Bold Ideas. Brave Execution. A marketing and advertising agency built for brands that refuse to be ignored.</p>
+        <form id="newsletter-form" class="mt-6 flex gap-2 max-w-sm">
+          <input type="email" placeholder="Your email" class="form-input" />
+          <button type="submit" class="btn-gold px-5 py-3 whitespace-nowrap">Subscribe</button>
+        </form>
+        <p id="newsletter-note" class="text-gold text-sm mt-2 h-4"></p>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Services</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="services.html" class="footer-link">Brand Strategy</a></li>
+          <li><a href="services.html" class="footer-link">Performance Ads</a></li>
+          <li><a href="services.html" class="footer-link">Creative Production</a></li>
+          <li><a href="services.html" class="footer-link">Social Media</a></li>
+          <li><a href="services.html" class="footer-link">SEO & Content</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Company</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="about.html" class="footer-link">About</a></li>
+          <li><a href="work.html" class="footer-link">Work</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Follow</h4>
+        <div class="flex gap-3">
+          <a href="#" class="social-icon" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8h5v16H0V8zm7.5 0H12v2.2h.07c.63-1.2 2.17-2.46 4.46-2.46C21.4 7.74 24 10 24 14.6V24h-5v-8.2c0-1.96-.04-4.48-2.73-4.48-2.73 0-3.15 2.13-3.15 4.34V24h-5V8z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.5h3.7l-8 9.1L24 22.5h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.5h7.6l5.2 6.9 6.1-6.9zm-1.3 18.8h2L6.5 3.6H4.4l13.2 16.7z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-white/45">
+        <p>© 2026 Bravos Media. All Rights Reserved.</p>
+        <div class="flex gap-6"><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

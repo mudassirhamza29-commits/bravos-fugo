@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bravos Media — Bold Ideas. Brave Execution.</title>
+  <meta name="description" content="Bravos Media — strategic marketing and disruptive advertising agency. We build brands that demand attention." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="glass-nav fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-display text-3xl leading-none">
+        <span class="text-gold">BRAVOS</span><span class="text-white"> MEDIA</span>
+      </a>
+      <div class="hidden md:flex items-center gap-9 text-sm font-semibold uppercase tracking-wide">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <a href="contact.html" class="btn-gold hidden md:inline-flex px-6 py-3 text-sm">Start a Project</a>
+      <button id="mobile-menu-btn" class="md:hidden text-gold" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="mobile-drawer md:hidden glass-nav px-5">
+      <div class="flex flex-col py-4 gap-1 text-sm font-semibold uppercase tracking-wide">
+        <a href="index.html" class="mobile-nav-link nav-link py-3">Home</a>
+        <a href="about.html" class="mobile-nav-link nav-link py-3">About</a>
+        <a href="services.html" class="mobile-nav-link nav-link py-3">Services</a>
+        <a href="work.html" class="mobile-nav-link nav-link py-3">Work</a>
+        <a href="contact.html" class="mobile-nav-link nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-gold mt-3 px-6 py-3 text-sm">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+        <span class="badge reveal">Bold Ideas. Brave Execution.</span>
+        <h1 class="font-display text-6xl sm:text-7xl lg:text-8xl mt-6 leading-none reveal">Our <span class="text-gold">Services</span></h1>
+        <p class="text-lg lg:text-xl text-white/65 max-w-2xl mx-auto mt-6 reveal">Every service designed to drive real growth.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES GRID -->
+    <section class="section-padding">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <span class="badge">What We Do</span>
+          <h2 class="font-display text-5xl lg:text-6xl mt-5">Built For Brands Ready To Move</h2>
+          <p class="text-white/60 max-w-2xl mx-auto mt-5">From strategy to execution, Bravos Media connects sharp thinking with bold creative and measurable performance.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-7">
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10">
+            <div class="text-gold mb-6">
+              <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M21 12h-3M12 21v-3M3 12h3"/></svg>
+            </div>
+            <h3 class="font-display text-4xl">Brand Strategy</h3>
+            <p class="text-white/60 mt-3">Positioning, identity, and messaging systems that clarify why your brand matters and why customers should care.</p>
+            <ul class="space-y-3 mt-7 text-white/72">
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Market research and competitive positioning</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Brand voice, messaging, and offer architecture</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Visual identity direction and creative systems</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Customer journey and conversion strategy</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Launch roadmap for campaigns and channels</span></li>
+            </ul>
+            <a href="contact.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-8 inline-block">Get Started →</a>
+          </div>
+
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10">
+            <div class="text-gold mb-6">
+              <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-7"/><path d="M18 7h1v5"/></svg>
+            </div>
+            <h3 class="font-display text-4xl">Performance Advertising</h3>
+            <p class="text-white/60 mt-3">Meta Ads, Google Ads, and paid media campaigns engineered to turn attention into pipeline, sales, and scale.</p>
+            <ul class="space-y-3 mt-7 text-white/72">
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Meta Ads and Google Ads strategy</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Full-funnel paid media planning and buying</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Conversion tracking, pixels, and analytics</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Creative testing, optimization, and scaling</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Weekly performance reporting and insights</span></li>
+            </ul>
+            <a href="contact.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-8 inline-block">Get Started →</a>
+          </div>
+
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10">
+            <div class="text-gold mb-6">
+              <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/><path d="M6 9h5M6 13h3"/></svg>
+            </div>
+            <h3 class="font-display text-4xl">Creative Production</h3>
+            <p class="text-white/60 mt-3">Cinematic video, photography, and design assets built to stop the scroll and make every campaign look premium.</p>
+            <ul class="space-y-3 mt-7 text-white/72">
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Campaign concepts and art direction</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Video production for ads, social, and web</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Photography, reels, graphics, and motion assets</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Landing page and ad creative design</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Content packages formatted for every channel</span></li>
+            </ul>
+            <a href="contact.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-8 inline-block">Get Started →</a>
+          </div>
+
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10">
+            <div class="text-gold mb-6">
+              <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h2a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-1l-4 3v-3h-4a3 3 0 0 1-3-3v-1"/><path d="M15 2H5a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h1v3l4-3h5a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3z"/></svg>
+            </div>
+            <h3 class="font-display text-4xl">Social Media Management</h3>
+            <p class="text-white/60 mt-3">Consistent, strategic social systems that build culture, grow audiences, and keep your community engaged.</p>
+            <ul class="space-y-3 mt-7 text-white/72">
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Monthly content calendars and channel strategy</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Caption writing, publishing, and scheduling</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Community management and audience engagement</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Short-form content direction and optimization</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Monthly analytics with next-move recommendations</span></li>
+            </ul>
+            <a href="contact.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-8 inline-block">Get Started →</a>
+          </div>
+
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10">
+            <div class="text-gold mb-6">
+              <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 11c1.66 0 3-1.57 3-3.5S17.66 4 16 4s-3 1.57-3 3.5 1.34 3.5 3 3.5z"/><path d="M8 11c1.66 0 3-1.57 3-3.5S9.66 4 8 4 5 5.57 5 7.5 6.34 11 8 11z"/><path d="M2 20c.7-3.5 3-5.5 6-5.5s5.3 2 6 5.5"/><path d="M10 20c.6-2.7 2.6-4.2 6-4.2 2.7 0 4.8 1.4 6 4.2"/></svg>
+            </div>
+            <h3 class="font-display text-4xl">Influencer Marketing</h3>
+            <p class="text-white/60 mt-3">Creator-led campaigns that match the right voices with the right audience and turn influence into measurable action.</p>
+            <ul class="space-y-3 mt-7 text-white/72">
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Creator sourcing, vetting, and outreach</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Brief development and campaign management</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Negotiation, timelines, and deliverable tracking</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>UGC production for paid and organic channels</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Performance reporting by creator and placement</span></li>
+            </ul>
+            <a href="contact.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-8 inline-block">Get Started →</a>
+          </div>
+
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10">
+            <div class="text-gold mb-6">
+              <svg width="58" height="58" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><path d="M8 11h6M11 8v6"/></svg>
+            </div>
+            <h3 class="font-display text-4xl">SEO &amp; Content Marketing</h3>
+            <p class="text-white/60 mt-3">Organic growth built with search strategy, long-form content, and authority-building systems that compound over time.</p>
+            <ul class="space-y-3 mt-7 text-white/72">
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Keyword research and organic growth strategy</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Long-form blogs, guides, and landing page content</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>On-page SEO, metadata, and content refreshes</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Content calendars aligned with buyer intent</span></li>
+              <li class="flex gap-3"><span class="text-gold font-bold">✓</span><span>Performance tracking and ranking opportunities</span></li>
+            </ul>
+            <a href="contact.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-8 inline-block">Get Started →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section-padding" style="background:#111111">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <span class="badge">Our Process</span>
+          <h2 class="font-display text-5xl lg:text-6xl mt-5">How We Work</h2>
+        </div>
+
+        <div class="relative grid md:grid-cols-4 gap-7">
+          <div class="hidden md:block absolute top-12 left-0 right-0 h-px timeline-line"></div>
+          <div class="card-dark reveal rounded-3xl p-8 relative z-10">
+            <div class="font-display text-6xl text-gold leading-none">01</div>
+            <h3 class="font-display text-3xl mt-5">Discovery</h3>
+            <p class="text-white/60 mt-3">We audit your brand, goals, audience, and market.</p>
+            <p class="text-white/50 mt-2">Then we define the real opportunities for growth.</p>
+          </div>
+          <div class="card-dark reveal rounded-3xl p-8 relative z-10">
+            <div class="font-display text-6xl text-gold leading-none">02</div>
+            <h3 class="font-display text-3xl mt-5">Strategy</h3>
+            <p class="text-white/60 mt-3">We build the roadmap, messaging, channels, and KPIs.</p>
+            <p class="text-white/50 mt-2">Every move gets tied to a measurable outcome.</p>
+          </div>
+          <div class="card-dark reveal rounded-3xl p-8 relative z-10">
+            <div class="font-display text-6xl text-gold leading-none">03</div>
+            <h3 class="font-display text-3xl mt-5">Execution</h3>
+            <p class="text-white/60 mt-3">We launch creative, media, content, and campaigns fast.</p>
+            <p class="text-white/50 mt-2">Your brand shows up consistently across every touchpoint.</p>
+          </div>
+          <div class="card-dark reveal rounded-3xl p-8 relative z-10">
+            <div class="font-display text-6xl text-gold leading-none">04</div>
+            <h3 class="font-display text-3xl mt-5">Results</h3>
+            <p class="text-white/60 mt-3">We track performance, learn quickly, and optimize hard.</p>
+            <p class="text-white/50 mt-2">The goal is momentum you can see and scale.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING TEASER -->
+    <section class="section-padding">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <span class="badge">Engagements</span>
+          <h2 class="font-display text-5xl lg:text-6xl mt-5">Choose Your Growth Lane</h2>
+          <p class="text-white/60 max-w-2xl mx-auto mt-5">Flexible monthly retainers for ambitious brands that want strategic thinking, premium creative, and reliable execution.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-7 items-stretch">
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10 flex flex-col">
+            <span class="badge w-max">Starter</span>
+            <h3 class="font-display text-5xl mt-6">Starter</h3>
+            <p class="font-display text-4xl text-gold mt-2">From $2,000/mo</p>
+            <p class="text-white/60 mt-4">A focused launchpad for brands that need clarity, consistency, and a stronger digital presence.</p>
+            <ul class="space-y-3 mt-8 text-white/72 flex-1">
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Brand and channel audit</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Monthly content calendar</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Core campaign creative</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Basic paid media guidance</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Monthly performance report</span></li>
+            </ul>
+            <a href="contact.html" class="btn-outline px-8 py-4 mt-9">Get Started</a>
+          </div>
+
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10 flex flex-col border-gold lg:scale-105 relative">
+            <span class="badge w-max">Most Popular</span>
+            <h3 class="font-display text-5xl mt-6">Growth</h3>
+            <p class="font-display text-4xl text-gold mt-2">From $5,000/mo</p>
+            <p class="text-white/60 mt-4">A full-service growth engine for brands ready to scale creative output, paid media, and conversion.</p>
+            <ul class="space-y-3 mt-8 text-white/72 flex-1">
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Integrated campaign strategy</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Meta and Google Ads management</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Ongoing creative production</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Social media management</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Weekly optimization and reporting</span></li>
+            </ul>
+            <a href="contact.html" class="btn-gold px-8 py-4 mt-9">Start Growing</a>
+          </div>
+
+          <div class="card-dark card-hover reveal rounded-3xl p-8 lg:p-10 flex flex-col">
+            <span class="badge w-max">Enterprise</span>
+            <h3 class="font-display text-5xl mt-6">Enterprise</h3>
+            <p class="font-display text-4xl text-gold mt-2">Custom</p>
+            <p class="text-white/60 mt-4">A bespoke partnership for teams that need advanced strategy, high-volume execution, and senior support.</p>
+            <ul class="space-y-3 mt-8 text-white/72 flex-1">
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Multi-channel growth strategy</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Dedicated senior account team</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Advanced analytics dashboards</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Influencer and creator programs</span></li>
+              <li class="flex gap-3"><span class="text-gold">•</span><span>Quarterly planning and growth sprints</span></li>
+            </ul>
+            <a href="contact.html" class="btn-outline px-8 py-4 mt-9">Talk To Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="bg-gold">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-20 text-center">
+        <h2 class="font-display text-5xl lg:text-7xl text-[#0D0D0D] reveal">Not sure which service fits? Let's talk.</h2>
+        <p class="text-[#0D0D0D]/75 font-semibold mt-4 reveal">Tell us where you want to go. We'll map the smartest path to get there.</p>
+        <a href="contact.html" class="reveal inline-flex mt-8 px-9 py-4 rounded-full bg-[#0D0D0D] text-white font-extrabold hover:-translate-y-1 transition-transform">Book a Strategy Call</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="background:#0a0a0a; border-top:2px solid var(--gold)">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-16 grid md:grid-cols-2 lg:grid-cols-5 gap-10">
+      <div class="lg:col-span-2">
+        <a href="index.html" class="font-display text-3xl"><span class="text-gold">BRAVOS</span><span class="text-white"> MEDIA</span></a>
+        <p class="text-white/55 mt-4 max-w-xs">Bold Ideas. Brave Execution. A marketing and advertising agency built for brands that refuse to be ignored.</p>
+        <form id="newsletter-form" class="mt-6 flex gap-2 max-w-sm">
+          <input type="email" placeholder="Your email" class="form-input" />
+          <button type="submit" class="btn-gold px-5 py-3 whitespace-nowrap">Subscribe</button>
+        </form>
+        <p id="newsletter-note" class="text-gold text-sm mt-2 h-4"></p>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Services</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="services.html" class="footer-link">Brand Strategy</a></li>
+          <li><a href="services.html" class="footer-link">Performance Ads</a></li>
+          <li><a href="services.html" class="footer-link">Creative Production</a></li>
+          <li><a href="services.html" class="footer-link">Social Media</a></li>
+          <li><a href="services.html" class="footer-link">SEO & Content</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Company</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="about.html" class="footer-link">About</a></li>
+          <li><a href="work.html" class="footer-link">Work</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Follow</h4>
+        <div class="flex gap-3">
+          <a href="#" class="social-icon" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8h5v16H0V8zm7.5 0H12v2.2h.07c.63-1.2 2.17-2.46 4.46-2.46C21.4 7.74 24 10 24 14.6V24h-5v-8.2c0-1.96-.04-4.48-2.73-4.48-2.73 0-3.15 2.13-3.15 4.34V24h-5V8z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.5h3.7l-8 9.1L24 22.5h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.5h7.6l5.2 6.9 6.1-6.9zm-1.3 18.8h2L6.5 3.6H4.4l13.2 16.7z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-white/45">
+        <p>© 2026 Bravos Media. All Rights Reserved.</p>
+        <div class="flex gap-6"><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

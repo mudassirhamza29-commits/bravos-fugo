@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bravos Media — Bold Ideas. Brave Execution.</title>
+  <meta name="description" content="Bravos Media — strategic marketing and disruptive advertising agency. We build brands that demand attention." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="glass-nav fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-display text-3xl leading-none">
+        <span class="text-gold">BRAVOS</span><span class="text-white"> MEDIA</span>
+      </a>
+      <div class="hidden md:flex items-center gap-9 text-sm font-semibold uppercase tracking-wide">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <a href="contact.html" class="btn-gold hidden md:inline-flex px-6 py-3 text-sm">Start a Project</a>
+      <button id="mobile-menu-btn" class="md:hidden text-gold" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="mobile-drawer md:hidden glass-nav px-5">
+      <div class="flex flex-col py-4 gap-1 text-sm font-semibold uppercase tracking-wide">
+        <a href="index.html" class="mobile-nav-link nav-link py-3">Home</a>
+        <a href="about.html" class="mobile-nav-link nav-link py-3">About</a>
+        <a href="services.html" class="mobile-nav-link nav-link py-3">Services</a>
+        <a href="work.html" class="mobile-nav-link nav-link py-3">Work</a>
+        <a href="contact.html" class="mobile-nav-link nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-gold mt-3 px-6 py-3 text-sm">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 text-center">
+        <span class="badge reveal">Portfolio</span>
+        <h1 class="reveal font-display text-6xl sm:text-7xl lg:text-8xl mt-6 leading-[0.92]">Our <span class="text-gold">Work</span></h1>
+        <p class="reveal text-lg lg:text-xl text-white/65 max-w-2xl mx-auto mt-6">Results that speak louder than promises.</p>
+      </div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <section class="py-10 border-b border-white/10" style="background:#111111">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="reveal flex flex-wrap justify-center gap-3">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="paid">Paid Ads</button>
+          <button class="filter-btn" data-filter="social">Social Media</button>
+          <button class="filter-btn" data-filter="seo">SEO</button>
+          <button class="filter-btn" data-filter="production">Production</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO GRID -->
+    <section class="section-padding">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="paid">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work1/800/600" alt="Nova Athletics campaign" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">Paid Ads</span>
+              <h2 class="font-display text-3xl mt-4">Nova Athletics</h2>
+              <p class="text-white/60 mt-2">Full-funnel acquisition sprint for a performance apparel launch.</p>
+              <p class="text-gold font-display text-3xl mt-4">340% ROAS</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="branding">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work2/800/600" alt="Lumen Coffee brand identity" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">Branding</span>
+              <h2 class="font-display text-3xl mt-4">Lumen Coffee</h2>
+              <p class="text-white/60 mt-2">A premium identity system built to turn daily rituals into loyalty.</p>
+              <p class="text-gold font-display text-3xl mt-4">2.4x Sales</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="social">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work3/800/600" alt="Vela Skincare social media campaign" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">Social Media</span>
+              <h2 class="font-display text-3xl mt-4">Vela Skincare</h2>
+              <p class="text-white/60 mt-2">Creator-led content architecture that made a clean beauty brand unmissable.</p>
+              <p class="text-gold font-display text-3xl mt-4">+180K Followers</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="seo">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work4/800/600" alt="Orbit Finance SEO growth" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">SEO</span>
+              <h2 class="font-display text-3xl mt-4">Orbit Finance</h2>
+              <p class="text-white/60 mt-2">Content clusters and technical fixes that moved qualified buyers to action.</p>
+              <p class="text-gold font-display text-3xl mt-4">+212% Organic Leads</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="production">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work5/800/600" alt="Apex Motors production shoot" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">Production</span>
+              <h2 class="font-display text-3xl mt-4">Apex Motors</h2>
+              <p class="text-white/60 mt-2">Cinematic launch assets designed for social, OOH, and dealer campaigns.</p>
+              <p class="text-gold font-display text-3xl mt-4">18M Video Views</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="paid">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work6/800/600" alt="Strata Home paid media campaign" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">Paid Ads</span>
+              <h2 class="font-display text-3xl mt-4">Strata Home</h2>
+              <p class="text-white/60 mt-2">High-intent search and paid social rebuilt around profit-first scaling.</p>
+              <p class="text-gold font-display text-3xl mt-4">-38% CPA</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="branding">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work7/800/600" alt="Zenith Labs brand refresh" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">Branding</span>
+              <h2 class="font-display text-3xl mt-4">Zenith Labs</h2>
+              <p class="text-white/60 mt-2">A sharper voice, visual system, and launch kit for a category challenger.</p>
+              <p class="text-gold font-display text-3xl mt-4">64% Lift in Recall</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="social">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work8/800/600" alt="Pulse Fitness social community growth" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">Social Media</span>
+              <h2 class="font-display text-3xl mt-4">Pulse Fitness</h2>
+              <p class="text-white/60 mt-2">Short-form storytelling and community prompts that turned members into advocates.</p>
+              <p class="text-gold font-display text-3xl mt-4">5.8x Engagement</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card stagger card-hover image-zoom reveal card-dark rounded-3xl overflow-hidden relative" data-category="production">
+            <div class="relative overflow-hidden">
+              <img src="https://picsum.photos/seed/work9/800/600" alt="Halo Drinks production campaign" class="w-full h-72 object-cover" />
+              <div class="overlay absolute inset-0 flex items-center justify-center">
+                <a href="case-study.html" class="btn-gold px-6 py-3">View Case Study</a>
+              </div>
+            </div>
+            <div class="p-6">
+              <span class="badge">Production</span>
+              <h2 class="font-display text-3xl mt-4">Halo Drinks</h2>
+              <p class="text-white/60 mt-2">A punchy campaign film and stills library built for a national retail push.</p>
+              <p class="text-gold font-display text-3xl mt-4">31% Sell-Through Lift</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="bg-gold">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-20 text-center">
+        <h2 class="font-display text-5xl lg:text-7xl text-[#0D0D0D] reveal">Want results like these?</h2>
+        <p class="text-[#0D0D0D]/75 font-semibold mt-4 reveal">Let's build your campaign.</p>
+        <a href="contact.html" class="reveal inline-flex mt-8 px-9 py-4 rounded-full bg-[#0D0D0D] text-white font-extrabold hover:-translate-y-1 transition-transform">Start a Project</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="background:#0a0a0a; border-top:2px solid var(--gold)">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-16 grid md:grid-cols-2 lg:grid-cols-5 gap-10">
+      <div class="lg:col-span-2">
+        <a href="index.html" class="font-display text-3xl"><span class="text-gold">BRAVOS</span><span class="text-white"> MEDIA</span></a>
+        <p class="text-white/55 mt-4 max-w-xs">Bold Ideas. Brave Execution. A marketing and advertising agency built for brands that refuse to be ignored.</p>
+        <form id="newsletter-form" class="mt-6 flex gap-2 max-w-sm">
+          <input type="email" placeholder="Your email" class="form-input" />
+          <button type="submit" class="btn-gold px-5 py-3 whitespace-nowrap">Subscribe</button>
+        </form>
+        <p id="newsletter-note" class="text-gold text-sm mt-2 h-4"></p>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Services</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="services.html" class="footer-link">Brand Strategy</a></li>
+          <li><a href="services.html" class="footer-link">Performance Ads</a></li>
+          <li><a href="services.html" class="footer-link">Creative Production</a></li>
+          <li><a href="services.html" class="footer-link">Social Media</a></li>
+          <li><a href="services.html" class="footer-link">SEO & Content</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Company</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="about.html" class="footer-link">About</a></li>
+          <li><a href="work.html" class="footer-link">Work</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Follow</h4>
+        <div class="flex gap-3">
+          <a href="#" class="social-icon" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8h5v16H0V8zm7.5 0H12v2.2h.07c.63-1.2 2.17-2.46 4.46-2.46C21.4 7.74 24 10 24 14.6V24h-5v-8.2c0-1.96-.04-4.48-2.73-4.48-2.73 0-3.15 2.13-3.15 4.34V24h-5V8z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.5h3.7l-8 9.1L24 22.5h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.5h7.6l5.2 6.9 6.1-6.9zm-1.3 18.8h2L6.5 3.6H4.4l13.2 16.7z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-white/45">
+        <p>© 2026 Bravos Media. All Rights Reserved.</p>
+        <div class="flex gap-6"><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

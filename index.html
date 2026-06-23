@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bravos Media — Bold Ideas. Brave Execution.</title>
+  <meta name="description" content="Bravos Media — strategic marketing and disruptive advertising agency. We build brands that demand attention." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="glass-nav fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-display text-3xl leading-none">
+        <span class="text-gold">BRAVOS</span><span class="text-white"> MEDIA</span>
+      </a>
+      <div class="hidden md:flex items-center gap-9 text-sm font-semibold uppercase tracking-wide">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="work.html" class="nav-link">Work</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <a href="contact.html" class="btn-gold hidden md:inline-flex px-6 py-3 text-sm">Start a Project</a>
+      <button id="mobile-menu-btn" class="md:hidden text-gold" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="mobile-drawer md:hidden glass-nav px-5">
+      <div class="flex flex-col py-4 gap-1 text-sm font-semibold uppercase tracking-wide">
+        <a href="index.html" class="mobile-nav-link nav-link py-3">Home</a>
+        <a href="about.html" class="mobile-nav-link nav-link py-3">About</a>
+        <a href="services.html" class="mobile-nav-link nav-link py-3">Services</a>
+        <a href="work.html" class="mobile-nav-link nav-link py-3">Work</a>
+        <a href="contact.html" class="mobile-nav-link nav-link py-3">Contact</a>
+        <a href="contact.html" class="btn-gold mt-3 px-6 py-3 text-sm">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero-grain min-h-screen flex items-center pt-20">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 w-full relative z-10 text-center">
+        <span class="badge reveal">Bold Ideas. Brave Execution.</span>
+        <h1 class="reveal font-display text-6xl sm:text-7xl lg:text-8xl xl:text-9xl mt-6 leading-[0.92]">
+          We Build Brands That<br><span class="text-gold">Demand Attention.</span>
+        </h1>
+        <p class="reveal text-lg lg:text-xl text-white/65 max-w-2xl mx-auto mt-7">
+          Strategic marketing. Disruptive advertising. Real results.
+        </p>
+        <div class="reveal flex flex-col sm:flex-row gap-4 justify-center mt-10">
+          <a href="work.html" class="btn-outline px-8 py-4">See Our Work</a>
+          <a href="contact.html" class="btn-gold px-8 py-4">Get a Proposal</a>
+        </div>
+      </div>
+      <a href="#stats" class="scroll-arrow absolute bottom-8 left-1/2 -translate-x-1/2 text-gold z-10" aria-label="Scroll down">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </a>
+    </section>
+
+    <!-- STATS BAR -->
+    <section id="stats" class="section-padding" style="background:#111111">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-10 text-center">
+        <div class="reveal">
+          <div class="font-display text-6xl text-gold counter" data-target="120" data-suffix="+">0</div>
+          <p class="uppercase tracking-widest text-xs text-white/60 mt-2">Clients</p>
+        </div>
+        <div class="reveal">
+          <div class="font-display text-6xl text-gold counter" data-target="40" data-prefix="$" data-suffix="M+">0</div>
+          <p class="uppercase tracking-widest text-xs text-white/60 mt-2">Ad Spend Managed</p>
+        </div>
+        <div class="reveal">
+          <div class="font-display text-6xl text-gold counter" data-target="98" data-suffix="%">0</div>
+          <p class="uppercase tracking-widest text-xs text-white/60 mt-2">Retention Rate</p>
+        </div>
+        <div class="reveal">
+          <div class="font-display text-6xl text-gold counter" data-target="8" data-suffix="+">0</div>
+          <p class="uppercase tracking-widest text-xs text-white/60 mt-2">Years</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="section-padding">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <span class="badge">What We Do</span>
+          <h2 class="font-display text-5xl lg:text-6xl mt-5">Services That Drive Growth</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-7">
+          <div class="card-dark card-hover reveal rounded-3xl p-8">
+            <div class="text-gold mb-5"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg></div>
+            <h3 class="text-3xl font-display">Brand Strategy</h3>
+            <p class="text-white/60 mt-3">Positioning and identity systems that make you unforgettable.</p>
+            <a href="services.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-5 inline-block">Learn More →</a>
+          </div>
+          <div class="card-dark card-hover reveal rounded-3xl p-8">
+            <div class="text-gold mb-5"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+            <h3 class="text-3xl font-display">Performance Advertising</h3>
+            <p class="text-white/60 mt-3">Paid media engineered for measurable, scalable returns.</p>
+            <a href="services.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-5 inline-block">Learn More →</a>
+          </div>
+          <div class="card-dark card-hover reveal rounded-3xl p-8">
+            <div class="text-gold mb-5"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+            <h3 class="text-3xl font-display">Creative Production</h3>
+            <p class="text-white/60 mt-3">Cinematic video, photography, and design that stops the scroll.</p>
+            <a href="services.html" class="text-gold font-bold text-sm uppercase tracking-wide mt-5 inline-block">Learn More →</a>
+          </div>
+        </div>
+        <div class="text-center mt-12 reveal">
+          <a href="services.html" class="btn-outline px-8 py-4">View All Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK PREVIEW -->
+    <section class="section-padding" style="background:#111111">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <span class="badge">Our Work Speaks</span>
+          <h2 class="font-display text-5xl lg:text-6xl mt-5">Results, Not Promises</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-7">
+          <a href="case-study.html" class="image-zoom card-hover reveal rounded-3xl overflow-hidden relative block">
+            <img src="https://picsum.photos/seed/bravos1/800/600" alt="Project" class="w-full h-72 object-cover" />
+            <div class="overlay absolute inset-0 flex items-center justify-center"><span class="btn-gold px-6 py-3">View Project</span></div>
+            <div class="p-6">
+              <span class="badge">Paid Ads</span>
+              <h3 class="font-display text-3xl mt-3">Nova Athletics</h3>
+              <p class="text-gold font-display text-2xl mt-1">340% ROAS</p>
+            </div>
+          </a>
+          <a href="case-study.html" class="image-zoom card-hover reveal rounded-3xl overflow-hidden relative block">
+            <img src="https://picsum.photos/seed/bravos2/800/600" alt="Project" class="w-full h-72 object-cover" />
+            <div class="overlay absolute inset-0 flex items-center justify-center"><span class="btn-gold px-6 py-3">View Project</span></div>
+            <div class="p-6">
+              <span class="badge">Branding</span>
+              <h3 class="font-display text-3xl mt-3">Lumen Coffee</h3>
+              <p class="text-gold font-display text-2xl mt-1">2.4x Sales</p>
+            </div>
+          </a>
+          <a href="case-study.html" class="image-zoom card-hover reveal rounded-3xl overflow-hidden relative block">
+            <img src="https://picsum.photos/seed/bravos3/800/600" alt="Project" class="w-full h-72 object-cover" />
+            <div class="overlay absolute inset-0 flex items-center justify-center"><span class="btn-gold px-6 py-3">View Project</span></div>
+            <div class="p-6">
+              <span class="badge">Social Media</span>
+              <h3 class="font-display text-3xl mt-3">Vela Skincare</h3>
+              <p class="text-gold font-display text-2xl mt-1">+180K Followers</p>
+            </div>
+          </a>
+        </div>
+        <div class="text-center mt-12 reveal">
+          <a href="work.html" class="btn-gold px-8 py-4">View All Work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT TEASER -->
+    <section class="section-padding">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+        <div class="reveal">
+          <span class="badge">Who We Are</span>
+          <h2 class="font-display text-5xl lg:text-6xl mt-5 leading-tight">A Team Built For <span class="text-gold">Impact</span></h2>
+          <p class="text-white/65 mt-6 text-lg">We're strategists, creatives, and media buyers obsessed with one thing: growth. We pair bold ideas with relentless execution. And we treat every brand like our own.</p>
+          <a href="about.html" class="btn-outline px-8 py-4 mt-8">Meet The Team</a>
+        </div>
+        <div class="reveal rounded-3xl overflow-hidden card-dark">
+          <img src="https://picsum.photos/seed/bravosteam/900/700" alt="Bravos Media team" class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTS MARQUEE -->
+    <section class="py-16" style="background:#111111">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 mb-10 text-center reveal">
+        <span class="badge">Trusted By</span>
+      </div>
+      <div class="marquee">
+        <div class="marquee-track font-display text-4xl text-white/35">
+          <span>NOVA</span><span>LUMEN</span><span>VELA</span><span>ORBIT</span><span>APEX</span><span>STRATA</span><span>ZENITH</span><span>PULSE</span><span>FORGE</span><span>HALO</span>
+          <span>NOVA</span><span>LUMEN</span><span>VELA</span><span>ORBIT</span><span>APEX</span><span>STRATA</span><span>ZENITH</span><span>PULSE</span><span>FORGE</span><span>HALO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section-padding">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <span class="badge">Testimonials</span>
+          <h2 class="font-display text-5xl lg:text-6xl mt-5">What Clients Say</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-7">
+          <div class="card-dark reveal rounded-3xl p-8">
+            <div class="star text-xl mb-4">★★★★★</div>
+            <p class="text-white/75 italic">"Bravos transformed our paid strategy. ROAS tripled in one quarter. Genuinely the best partner we've had."</p>
+            <div class="mt-6"><p class="font-bold">Sarah Mensah</p><p class="text-white/50 text-sm">CMO, Nova Athletics</p></div>
+          </div>
+          <div class="card-dark reveal rounded-3xl p-8">
+            <div class="star text-xl mb-4">★★★★★</div>
+            <p class="text-white/75 italic">"The rebrand was electric. Our customers finally see who we really are. Sales followed instantly."</p>
+            <div class="mt-6"><p class="font-bold">David Cole</p><p class="text-white/50 text-sm">Founder, Lumen Coffee</p></div>
+          </div>
+          <div class="card-dark reveal rounded-3xl p-8">
+            <div class="star text-xl mb-4">★★★★★</div>
+            <p class="text-white/75 italic">"Fearless, fast, and data-driven. They grew our social from zero to a real community in months."</p>
+            <div class="mt-6"><p class="font-bold">Priya Raman</p><p class="text-white/50 text-sm">Director, Vela Skincare</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA BANNER -->
+    <section class="bg-gold">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-20 text-center">
+        <h2 class="font-display text-5xl lg:text-7xl text-[#0D0D0D] reveal">Ready to Go Brave?</h2>
+        <p class="text-[#0D0D0D]/75 font-semibold mt-4 reveal">Let's build a brand the market can't ignore.</p>
+        <a href="contact.html" class="reveal inline-flex mt-8 px-9 py-4 rounded-full bg-[#0D0D0D] text-white font-extrabold hover:-translate-y-1 transition-transform">Start a Project</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="background:#0a0a0a; border-top:2px solid var(--gold)">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-16 grid md:grid-cols-2 lg:grid-cols-5 gap-10">
+      <div class="lg:col-span-2">
+        <a href="index.html" class="font-display text-3xl"><span class="text-gold">BRAVOS</span><span class="text-white"> MEDIA</span></a>
+        <p class="text-white/55 mt-4 max-w-xs">Bold Ideas. Brave Execution. A marketing and advertising agency built for brands that refuse to be ignored.</p>
+        <form id="newsletter-form" class="mt-6 flex gap-2 max-w-sm">
+          <input type="email" placeholder="Your email" class="form-input" />
+          <button type="submit" class="btn-gold px-5 py-3 whitespace-nowrap">Subscribe</button>
+        </form>
+        <p id="newsletter-note" class="text-gold text-sm mt-2 h-4"></p>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Services</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="services.html" class="footer-link">Brand Strategy</a></li>
+          <li><a href="services.html" class="footer-link">Performance Ads</a></li>
+          <li><a href="services.html" class="footer-link">Creative Production</a></li>
+          <li><a href="services.html" class="footer-link">Social Media</a></li>
+          <li><a href="services.html" class="footer-link">SEO & Content</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Company</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="about.html" class="footer-link">About</a></li>
+          <li><a href="work.html" class="footer-link">Work</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="services.html" class="footer-link">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-xl text-white mb-4">Follow</h4>
+        <div class="flex gap-3">
+          <a href="#" class="social-icon" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 8h5v16H0V8zm7.5 0H12v2.2h.07c.63-1.2 2.17-2.46 4.46-2.46C21.4 7.74 24 10 24 14.6V24h-5v-8.2c0-1.96-.04-4.48-2.73-4.48-2.73 0-3.15 2.13-3.15 4.34V24h-5V8z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.5h3.7l-8 9.1L24 22.5h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.5h7.6l5.2 6.9 6.1-6.9zm-1.3 18.8h2L6.5 3.6H4.4l13.2 16.7z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-5 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-white/45">
+        <p>© 2026 Bravos Media. All Rights Reserved.</p>
+        <div class="flex gap-6"><a href="#" class="footer-link">Privacy Policy</a><a href="#" class="footer-link">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
